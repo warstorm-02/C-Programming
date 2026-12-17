@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <conio.h>
 int main()
 {
     float KH, SP, SPL, ISL, TVE, AR, PL, PHY, ED, MATH;
@@ -30,11 +31,12 @@ int main()
     printf("Enter PHY 4141 (Physics) Grade: ");
     scanf("%f",&PHY);
 
-    printf("Enter PHY 4142 (Physics Lab) Grade: ");
+    printf("Enter PHY 4142 (Physics Lab) Grade: \n \n");
     scanf("%f",&PL);
 
     float CG=(((ED*0.75)+(PL*0.75)+(MATH*4)+(TVE*3)+(AR*1)+(ISL*2)+(PHY*3)+(SPL*1.5)+(SP*3)+(KH*3))/22);
 
-    printf("Your CG is %.2f",CG);
+    printf("\nYour CG is %.2f",CG);
+    getch ();
     return 0;
 }
